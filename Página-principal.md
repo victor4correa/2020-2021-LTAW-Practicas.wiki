@@ -7,6 +7,15 @@
 1. Enlaces
 1. Licencia
 
+
+# **CV**
+
+# **Descripcion tecnica**
+
+# **Enlaces**
+
+# **Licencia**
+
 Por hacer:
 
 * Índice de contenido: Enlaces a las diferentes secciones de la página principal
