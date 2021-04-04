@@ -31,10 +31,7 @@
 
 
 # **Enlaces**
-
+* [Wiki de la asignatura](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+* [Mi Repositorio](https://github.com/victor4correa/2020-2021-LTAW-Practicas)
 # **Licencia**
-
-Por hacer:
-
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+![](https://github.com/victor4correa/2020-2021-LTAW-Practicas/blob/main/P0/CreativeCommons-1024x358.png?raw=true)
