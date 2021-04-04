@@ -2,10 +2,13 @@
 ![](https://github.com/victor4correa/2020-2021-LTAW-Practicas/blob/main/P0/1366_2000.jpeg?raw=true)
 
 # **Indice**
+1. CV
+1. Descripcion tecnica
+1. Enlaces
+1. Licencia
 
 Por hacer:
 
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 * Índice de contenido: Enlaces a las diferentes secciones de la página principal
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
