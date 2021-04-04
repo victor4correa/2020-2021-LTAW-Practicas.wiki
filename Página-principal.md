@@ -2,10 +2,10 @@
 ![](https://github.com/victor4correa/2020-2021-LTAW-Practicas/blob/main/P0/1366_2000.jpeg?raw=true)
 
 # **Indice**
-1. CV
-1. Descripcion tecnica
-1. Enlaces
-1. Licencia
+1. [CV](#CV)
+1. [Descripcion tecnica](#Descripcion tecnica)
+1. [Enlaces](#Enlaces)
+1. [Licencia](#Licencia)
 
 
 # **CV**
