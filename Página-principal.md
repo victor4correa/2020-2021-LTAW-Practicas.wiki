@@ -3,12 +3,25 @@
 
 # **Indice**
 1. [CV](#CV)
-1. [Descripcion tecnica](#Descripcion tecnica)
+1. [Descripcion tecnica](#Descripcion-tecnica)
 1. [Enlaces](#Enlaces)
 1. [Licencia](#Licencia)
 
 
 # **CV**
+## Formacion
+* Futuro ingeniero
+* Entrenador Nivel-1 Futbol
+
+## Experiencia profesional
+* _Monitor deportivo_ (Desde 2009 hasta 2019)
+* _Asesor academico en UNIR_ (Desde enero 2019 hasta agosto de 2020)
+* _Jefe de Equipo Departamento de Admisiones Facultad de Educacion Internacional_ (Desde agosto 2020 a diciembre 2020)
+* _Director del Departamento de Admisiones Perú en UNIR_ (Desde diciembre 2020 a la actualidad)
+## RRSS
+* [Twitter](https://twitter.com/Victor4Correa)
+* [Facebook](https://www.facebook.com/victor.correaruiz)
+* [Instagram](https://www.instagram.com/victor4correa/?hl=es)
 
 # **Descripcion tecnica**
 
@@ -18,7 +31,6 @@
 
 Por hacer:
 
-* Índice de contenido: Enlaces a las diferentes secciones de la página principal
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
